@@ -2,7 +2,7 @@
 
 ## Objective
 Use analytics and machine learning to understand the primary causes of employee resignation, explain model predictions with SHAP, and deliver actionable attrition prevention strategies alongside an interactive Power BI dashboard.
-
+ 
 ---  
 
 ## 1. Data Understanding & Preparation 
