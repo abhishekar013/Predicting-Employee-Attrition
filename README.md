@@ -6,7 +6,7 @@ Use analytics and machine learning to understand the primary causes of employee 
 ---  
 
 ## 1. Data Understanding & Preparation  
-- Imported and explored the HR dataset (**1,470 employee records across 35 variables**).
+- Imported and explored the HR dataset (**1,470 employee records across 35 variables**). 
 - Verified there were no missing values.
 - Removed non-informative columns: `EmployeeCount`, `EmployeeNumber`, `StandardHours`, `Over18`.
 - Converted the target variable **Attrition** into binary format (`Yes = 1`, `No = 0`).
